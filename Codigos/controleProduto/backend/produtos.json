@@ -1,23 +1,5 @@
 [
   {
-    "id": 1,
-    "nome": "Camiseta",
-    "preco": 29.99,
-    "estoque": 100
-  },
-  {
-    "id": 2,
-    "nome": "Calça Jeans",
-    "preco": 79.99,
-    "estoque": 50
-  },
-  {
-    "id": 3,
-    "nome": "Tênis",
-    "preco": 149.99,
-    "estoque": 30
-  },
-  {
     "id": 1780526300341,
     "nome": "Arroz",
     "preco": 6,
